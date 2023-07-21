@@ -1,5 +1,5 @@
 A DeFi and DeAi project on ICP Blockchain
-- AI Smart Contract
+- AI Smart Contract, native Web3 AI
 - AI Smart Contract solutions applied to DeFi
 - no wallet
 - reverse gass
