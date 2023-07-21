@@ -1,1 +1,1 @@
-A DeFi and DeAi project on ICP
+A DeFi and DeAi project on ICP Blockchain
