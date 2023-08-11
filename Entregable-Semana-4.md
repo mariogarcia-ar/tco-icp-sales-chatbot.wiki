@@ -21,7 +21,7 @@ _¿Cuáles son los objetivos principales de tu proyecto y cómo se alinea con la
 
 
 # Ventajas de hacerlo en IC
-_¿Qué beneficios tiene crear este proyecto con blockchain comparado con tecnología común? _
+_¿Qué beneficios tiene crear este proyecto con blockchain comparado con tecnología común?_
 
 # Nombre tentativo de la aplicación
 _¿Cuáles son las ventajas y diferencias clave de utilizar el protocolo Internet Computer (ICP) en comparación con otras cadenas de bloques?_
