@@ -1,6 +1,6 @@
 
 # Sales Chatbot
-An Automated Sales Agent (also known as an Autonomous Sales Agent or Sales Chatbot) is a computer program or AI system designed to automate and handle various aspects of the sales process. 
+An Automated Sales Agent to automate and handle various aspects of the sales process. 
 It acts as a virtual sales representative, 
 - **interacting** with **customers** or potential clients, 
 - **answering** their **inquiries**, 
