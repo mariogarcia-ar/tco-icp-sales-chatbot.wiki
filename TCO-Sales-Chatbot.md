@@ -19,5 +19,7 @@ In conclusion, the ICP-powered Sales Chatbot represents a leap forward in sales 
 - More than 20 years developing software for financial institutions in Latin America.
 
 **Maximiliano Isa Pavia** – Marketing and operations
-- MBA (University of Virginia), Master of Finance and Accounting.
-- More than 15 years of experience in the development of financial products
+- MBA (University of Virginia), VA, USA.
+- Master of Finance, Universidad Nacional de Rosario, Argentina
+- Bachelor of Accountancy
+- More than 15 years of experience in the development of financial products for corporations
