@@ -14,7 +14,8 @@ In conclusion, the ICP-powered Sales Chatbot represents a leap forward in sales 
 # Team:
 Mario Garcia – Software development
 - Systems Engineer – Data Scientist
-- Micromaster, Statistics and Sciences – MIT - UTEC
+- Micromaster, Statistics and Sciences – MIT 
+- Master in Data Science - UTEC
 - More than 20 years developing software for financial institutions in Latin America.
 
 Maximiliano Isa Pavia– Marketing and operations
