@@ -1,6 +1,6 @@
 
 # Sales Chatbot
-An Automated Sales Agent to automate and handle various aspects of the sales process. 
+An Automated Sales Agent to automate and handle the sales funnel: Awareness, Consideration, Purchase, Service and Loyalty. 
 It acts as a virtual sales representative, 
 - **interacting** with **customers** or potential clients, 
 - **answering** their **inquiries**, 
@@ -32,6 +32,21 @@ Using blockchain for a sales chatbot can offer several benefits and advantages, 
 - Customer Privacy: Blockchain can provide a secure way to manage customer identities and data without storing sensitive information on centralized servers. This approach can help protect customer privacy and prevent data misuse.
 - Eliminating Middlemen: By leveraging blockchain technology, businesses can potentially remove intermediaries or middlemen from the sales process, reducing costs and increasing efficiency.
 - Loyalty Programs: Blockchain can facilitate transparent and secure loyalty reward programs, where customers can earn and redeem loyalty points easily through the sales chatbot.
+
+# Why Internet Computer
+**Scalability**
+The ICP is a layer-1 blockchain, and its partitioning into subnet blockchains is what allows the network to infinitely scale. 
+Each subnet blockchain is capable of processing update and query calls independently from other subnets. This means that the entire network can easily be scaled by simply adding more subnets to the network. 
+
+**Canister Smart contracts**
+A super power smart contract which stores not only the code but also the data. 
+
+**Real Web3**
+As Dominic Williams mentioned in a Coindesk article "Currently, most blockchains lack the necessary infrastructure to support AI models due to their limited computing power as AI requires substantial computational resources and data sets. Limitations on computing power are caused in part by the fact that the majority of blockchains are not fully decentralized. Instead, many of the world’s most popular blockchains today are reliant on a centralized cloud infrastructure (i.e. Google Cloud and Amazon Web Services), hindering the blockchain’s ability to support processing and storing data at the speed required for AI."
+Instead, ICP is a completely decentralized blockchain, offering compute power matching or exceeding Web2 cloud servers, allowing AI models to be run entirely inside of smart contracts.
+
+**ICP Latam community support**
+
 
 However, it's essential to note that implementing blockchain technology for a sales chatbot requires careful consideration of the specific use case, the scalability of the blockchain network, and the technical expertise to build and maintain the solution. While blockchain offers significant benefits, it may not be suitable for every sales chatbot application, and businesses should evaluate its applicability based on their specific needs and requirements.
 
