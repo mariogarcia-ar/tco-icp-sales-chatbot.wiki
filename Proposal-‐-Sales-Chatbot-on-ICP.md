@@ -7,7 +7,8 @@ It acts as a virtual sales representative,
 - **providing information** about **products or services,** and ultimately 
 - attempting **to convert** **leads** into **sales**.
 
-These sales agents are typically powered by artificial intelligence and natural language processing capabilities, allowing them to engage in conversations with users in a human-like manner. They can be implemented through various channels, such as websites, mobile apps, social media platforms, and messaging services.
+These sales agents are typically powered by artificial intelligence and natural language processing capabilities, allowing them to engage in conversations with users in a human-like manner, thanks to generative AI powered by very large machine learning models pre-trained on vast amounts of data, commonly referred to as foundation models (FMs). A subset of FMs are the so-called large language models (LLMs), which are trained on trillions of words across many natural-language tasks. 
+They can be implemented through various channels, such as websites, mobile apps, social media platforms, and messaging services.
 
 Key features and functions of an Automated Sales Agent may include:
  - **Lead Generation**: Collecting potential customer information and qualifying leads based on predefined criteria.
