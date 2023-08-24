@@ -17,6 +17,6 @@ Mario Garcia – Software development
 - Micromaster, Statistics and Sciences – MIT - UTEC
 - More than 20 years developing software for financial institutions in Latin America.
 
-Maximiliano – Marketing and operations
+Maximiliano Isa Pavia– Marketing and operations
 - MBA (University of Virginia), Master of Finance and Accounting.
 - More than 15 years of experience in the development of financial products
