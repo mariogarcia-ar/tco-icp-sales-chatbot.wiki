@@ -21,5 +21,5 @@ In conclusion, the ICP-powered Sales Chatbot represents a leap forward in sales 
 **Maximiliano Isa Pavia** – Marketing and operations
 - MBA (University of Virginia), VA, USA.
 - Master of Finance, Universidad Nacional de Rosario, Argentina
-- Bachelor of Accountancy
+- Bachelor of Accountancy, Universidad Austral de Rosario, Argentina
 - More than 15 years of experience in the development of financial products for corporations
