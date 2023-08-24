@@ -12,12 +12,12 @@ The burgeoning ICP Latam community further underscores the system's support and 
 In conclusion, the ICP-powered Sales Chatbot represents a leap forward in sales automation and customer engagement. It leverages the power of blockchain to heighten security, transparency, and efficiency in the sales process. While challenges exist, careful consideration of your specific needs and available resources will guide you toward a decision that optimally aligns with your business goals. Thank you for your attention. The future of sales has arrived, and it's powered by ICP and Decentralized AI.
 
 # Team:
-Mario Garcia – Software development
+**Mario Garcia** – Software development
 - Systems Engineer – Data Scientist
 - Micromaster, Statistics and Sciences – MIT 
 - Master in Data Science - UTEC
 - More than 20 years developing software for financial institutions in Latin America.
 
-Maximiliano Isa Pavia– Marketing and operations
+**Maximiliano Isa Pavia** – Marketing and operations
 - MBA (University of Virginia), Master of Finance and Accounting.
 - More than 15 years of experience in the development of financial products
