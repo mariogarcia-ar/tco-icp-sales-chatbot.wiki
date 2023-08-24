@@ -34,14 +34,14 @@ Using blockchain for a sales chatbot can offer several benefits and advantages, 
 - Loyalty Programs: Blockchain can facilitate transparent and secure loyalty reward programs, where customers can earn and redeem loyalty points easily through the sales chatbot.
 
 # Why Internet Computer
-- **Scalability**
+- **Scalability**: 
 The ICP is a layer-1 blockchain, and its partitioning into subnet blockchains is what allows the network to infinitely scale. 
 Each subnet blockchain is capable of processing update and query calls independently from other subnets. This means that the entire network can easily be scaled by simply adding more subnets to the network. 
 
-- **Canister Smart contracts**
+- **Canister Smart contracts**: 
 A super power smart contract which stores not only the code but also the data. 
 
-- **Real Web3**
+- **Real Web3**: 
 As Dominic Williams mentioned in a Coindesk article "Currently, most blockchains lack the necessary infrastructure to support AI models due to their limited computing power as AI requires substantial computational resources and data sets. Limitations on computing power are caused in part by the fact that the majority of blockchains are not fully decentralized. Instead, many of the world’s most popular blockchains today are reliant on a centralized cloud infrastructure (i.e. Google Cloud and Amazon Web Services), hindering the blockchain’s ability to support processing and storing data at the speed required for AI."
 Instead, ICP is a completely decentralized blockchain, offering compute power matching or exceeding Web2 cloud servers, allowing AI models to be run entirely inside of smart contracts.
 
