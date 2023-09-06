@@ -1,1 +1,1 @@
-Welcome to the tco-icp-sales-chatbot wiki!
+Introducing an ICP-powered Sales Chatbot that redefines the sales journey, guiding customers seamlessly through Awareness to Loyalty with 24/7 virtual assistance. These AI-driven agents operate across platforms, streamlining lead generation, personalizing recommendations, and enhancing customer engagement. Leveraging blockchain via the Internet Computer Protocol, data security is fortified through decentralization and immutability. Smart contracts further optimize processes while ICP's scalability empowers AI integration
